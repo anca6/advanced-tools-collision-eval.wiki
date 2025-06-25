@@ -1,7 +1,7 @@
 # Collision Detection Evaluation – Final Report
 
 ## 1. Introduction
-> What this project is about. What you tested and why.
+> What this project is about
 
 ## 2. Setup
 - Unity version

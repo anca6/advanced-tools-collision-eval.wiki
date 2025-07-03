@@ -173,7 +173,7 @@ Analysis:
 - BoxColliders use **AABB (Axis-Aligned Bounding Boxes)**, which are cheap to check, with just a few min/max comparisons per axis.
 - But when too many objects overlap, Unity has to run extra **narrow-phase checks** even if objects don’t actually collide.
 - The trendline shows clear **O(n²)** behavior, with R² at around 0.86, meaning performance scales poorly without optimizations.
-- Unity doesn’t automatically use spatial partitioning like **Octrees** or **BVHs**, so each object ends up tested against many others.
+- Unity doesn’t automatically use spatial partitioning like **Octrees**, so each object ends up tested against many others.
 - This confirms two key takeaways:
   1. **AABBs are fast**, but only effective when most objects aren’t overlapping.
   2. Without extra systems to limit checks, **performance breaks down quickly** as object count rises.
